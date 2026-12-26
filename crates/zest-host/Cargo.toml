@@ -1,0 +1,39 @@
+[package]
+name = "zest-host"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Scanning, hosting and windows for CLAP, VST3, VST2, LV2 and LADSPA plugins"
+authors = ["Ryno Kotze <lemon.xah@gmail.com>"]
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "zest_host"
+path = "src/lib.rs"
+
+[[bin]]
+name = "zest-plugin-host"
+path = "src/bin/zest-plugin-host.rs"
+
+[dependencies]
+lilv = "0.2"
+lv2_raw = "0.3"
+clap-sys = "0.6"
+vst3 = "0.3"
+parking_lot = "0.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+libc = "0.2"
+zestbay-ui-toolkit = { path = "../ui-toolkit" }
+zest-host-ipc = { path = "../zest-host-ipc" }
+env_logger = "0.11"
+log = "0.4"
+base64 = "0.23"
+rtrb = "0.4"
+
+[dev-dependencies]
+uuid = { version = "1", features = ["v4"] }
+
+[lints]
+workspace = true

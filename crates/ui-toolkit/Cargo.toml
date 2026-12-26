@@ -1,0 +1,18 @@
+[package]
+name = "zestbay-ui-toolkit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "X11 window embedding and runtime-loaded GTK3 for ZestBay plugin UIs"
+
+[lib]
+name = "zestbay_ui_toolkit"
+path = "src/lib.rs"
+
+[dependencies]
+libc = "0.2"
+
+[lints]
+workspace = true

@@ -1,0 +1,22 @@
+[package]
+name = "zest-host-ipc"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Shared memory and messages between an audio program and the zest-host plugin process"
+authors = ["Ryno Kotze <lemon.xah@gmail.com>"]
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "zest_host_ipc"
+path = "src/lib.rs"
+
+[dependencies]
+libc = "0.2"
+log = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[lints]
+workspace = true
